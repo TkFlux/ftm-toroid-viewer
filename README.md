@@ -4,7 +4,7 @@ Educational interactive sketch of Field-Reversed Configuration (FRC) / compact-t
 
 ## Open the viewer
 
-- **GitHub Pages** (if enabled): https://tkflux.github.io/ftm-toroid-viewer/
+- **Live demo:** https://ftm-toroid-viewer.vercel.app
 - Or open `index.html` directly in a modern browser.
 
 ## Controls
